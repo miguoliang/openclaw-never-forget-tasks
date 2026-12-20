@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** It is kept public as a record of earlier work and is not current work.
+
 # openclaw-never-forget-tasks
 
 **Multi-agent task tracking and progress reporting** — TypeScript + Node, providing both **MCP Server** and **OpenClaw Plugin**, designed for a CEO Agent managing multiple specialized agents.
